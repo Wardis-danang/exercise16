@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Transition Squares</title>
+<style>
+    .square {
+        width: 100px;
+        height: 100px;
+        background: pink;
+        margin: 20px 0;
+        font-size: 24px;
+        text-align: center;
+        line-height: 100px;
+        transition: all 0.5s ease;
+    }
+
+    #sq1:hover {
+        width: 400px;
+    }
+
+    #sq2:hover {
+        transform: scale(1.7) translateX(100px);
+    }
+</style>
+</head>
+<body>
+
+<h2>Hover the squares</h2>
+
+<div id="sq1" class="square">1</div>
+<div id="sq2" class="square">2</div>
+
+</body>
+</html>
